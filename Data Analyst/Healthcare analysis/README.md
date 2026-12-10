@@ -49,4 +49,8 @@ A clean dataset of **54,860 rows**: duplicate-free, consistent on billing amount
 ## Files
 
 - `Healthcare_pretreatment.ipynb`: preprocessing notebook
+- `Healthcare_dataset.csv`: raw dataset
 - `healthcare_clean.csv`: cleaned dataset used in the dashboard
+
+## Sources:
+- `Healthcare dataset` on Kaggle ([Link](https://www.kaggle.com/datasets/prasad22/healthcare-dataset))
